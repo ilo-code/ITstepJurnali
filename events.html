@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+
+<html lang="ka">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ღონისძიებები — ჟურნალი Step</title>
+<link href="style.css" rel="stylesheet"/>
+<style>
+    .img-placeholder {
+      background: #dde3f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #8898bb;
+      font-size: 13px;
+      font-family: system-ui, sans-serif;
+    }
+    .card-img.img-placeholder { height: 190px; }
+  </style>
+<link href="logo-crop.png" rel="icon"/><link href="theme.css" rel="stylesheet"/></head>
+<body>
+<header class="site-header">
+<div class="container">
+<div class="header-inner">
+<a class="site-logo" href="index.html"><img alt="Step IT Academy" class="logo-img" src="logo-crop.png"/><span class="logo-journal">ჟურნალი</span></a>
+<nav class="site-nav">
+<a href="index.html">მთავარი</a>
+<a href="about.html">ჩვენ შესახებ</a>
+<a class="active" href="events.html">ღონისძიებები</a>
+<a href="articles.html">სტატიები</a>
+<a href="entertainment.html">გართობა</a>
+</nav>
+<button aria-label="მენიუ" class="hamburger">
+<span></span><span></span><span></span>
+</button>
+</div>
+</div>
+</header>
+<div class="page-wrapper">
+<div class="slogan-ribbon">
+<span>განვითარდი და განავითარე</span>
+</div>
+<div class="page-header">
+<div class="container" style="padding-left: 60px;">
+<h1>ღონისძიებები</h1>
+<p>Step School-ის ბოლო ღონისძიებები, გამოფენები და ვარქშოფები</p>
+</div>
+</div>
+<section class="section-block">
+<div class="container" style="padding-left: 60px;">
+<div class="cards-grid" data-render="event"></div>
+</div>
+</section>
+<section class="section-block">
+<div class="container" style="padding-left: 60px;">
+<h2 class="section-title">წაიკითხე ჟურნალში</h2>
+<div class="cards-grid" data-render="card:article" data-limit="3"></div>
+</div>
+</section>
+</div>
+<footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-col">
+<h4>სკოლის ინფორმაცია</h4>
+<p>Step School Georgia</p>
+<p>მისამართი: ალ. ყაზბეგის გამზ. #34<br/>თბილისი, საქართველო</p>
+<p>ტელ: +995 32 215 55 51</p>
+<p>ელ: <a href="mailto:study@itstep.ge">study@itstep.ge</a></p>
+<p><a href="https://itstep.school.ge" target="_blank">itstep.school.ge</a></p>
+</div>
+<div class="footer-col">
+<h4>რედაქცია</h4>
+<ul>
+<li>ილია წივილაშვილი</li>
+</ul>
+</div>
+<div class="footer-col">
+<h4>სოციალური ქსელები</h4>
+<div class="social-links">
+<a href="https://www.facebook.com/schoolofstep" target="_blank">Facebook — School of Step</a>
+<a href="https://www.instagram.com/schoolofitstep" target="_blank">Instagram — @schoolofitstep</a>
+</div>
+</div>
+</div>
+<div class="footer-bottom">
+      © 2026 ჟურნალი Step · Step School Georgia
+    </div>
+</div>
+</footer>
+<script src="articles.js"></script>
+<script src="main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="enhance.js"></script>
+<script src="fx.js"></script>
+</body>
+</html>
