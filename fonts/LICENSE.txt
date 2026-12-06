@@ -1,0 +1,31 @@
+Font: BPG Ucnobi GPL&GNU
+
+Embedded copyright notice:
+Copyright (c) BPG-InfoTech, 2011. All rights reserved.
+
+Embedded licence statement:
+May be distributed under the terms 
+of General Public License(GPL).
+http://www.gnu.org/licenses/gpl.html
+
+Are licensed for free distribution by individuals and by
+companies independently, or along with any GNU 
+Linux System or other open-source software, 
+as well for free use of the typefaces for commercial
+and noncommercial needs.
+
+BPG-InfoTech
+Besarion Paata Gugushvili
+besarioni@gmail.com
+besarion.gugushvili@hotmail.com
+
+http://bpgfonts.wordpress.com
+
+Embedded licence URL: http://bpgfonts.wordpress.com
+
+Author release pages:
+https://bpgfonts.wordpress.com/
+
+Original author downloads:
+https://app.box.com/s/n6tnypxbsyltjjnm8xcc/file/2027689186
+

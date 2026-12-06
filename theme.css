@@ -372,3 +372,50 @@ body.theme-dark { --page-bg: #140b06; --page-fg: #FBF6EA; }
 /* ================= Images: whole 16:10 illustration visible everywhere ================= */
 .card-img, .article-cover, .article-item-img { aspect-ratio: 16 / 10; height: auto; object-fit: contain; background: #FBF6EA; }
 .img-placeholder { display: flex; align-items: center; justify-content: center; font-size: 13px; }
+
+/* Larger reading sizes for BPG Ucnobi */
+.logo-journal { font-size: 15px; }
+.site-nav a { font-size: 16px; }
+.hero p { font-size: 18px; }
+.card-tag { font-size: 12px; }
+.card-title { font-size: 17px; }
+.card-excerpt { font-size: 15px; }
+.card-date { font-size: 14px; }
+.article-item-title { font-size: 19px; }
+.article-item-excerpt { font-size: 15px; }
+.article-meta { font-size: 14px; }
+.sidebar-title { font-size: 17px; }
+.popular-list li { font-size: 15px; }
+.tags-cloud a { font-size: 14px; }
+.more-link { font-size: 15px; }
+.mini-card-title { font-size: 15px; }
+.mini-card-date { font-size: 13px; }
+.page-header p { font-size: 16px; }
+.about-text p { font-size: 17px; }
+.team-name { font-size: 16px; }
+.team-role { font-size: 14px; }
+.event-location { font-size: 13px; }
+.footer-col h4 { font-size: 15px; }
+.footer-col p,
+.footer-col li,
+.social-links a { font-size: 15px; }
+.footer-bottom { font-size: 14px; }
+.empty-note { font-size: 16px; }
+.article-back { font-size: 16px; }
+.toc a { font-size: 15px; }
+.fc strong { font-size: 17px; }
+.fc small { font-size: 14px; }
+.mq-pill { font-size: 16px; }
+.feed-tabs button { font-size: 16px; }
+.post-excerpt { font-size: 16px; }
+.post-meta { font-size: 14px; }
+.img-placeholder { font-size: 15px; }
+
+@media (max-width: 768px) {
+  .logo-journal { font-size: 13px; }
+  .site-nav a { font-size: 15px; }
+  .hero p { font-size: 16px; }
+  .footer-col p,
+  .footer-col li,
+  .social-links a { font-size: 14px; }
+}
