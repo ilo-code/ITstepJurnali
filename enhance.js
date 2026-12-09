@@ -21,13 +21,13 @@
   function href(a) { return 'article.html?id=' + encodeURIComponent(a.id); }
 
   var E = window.EVENTS || [];
-  function fhref(a) { return a.type === 'event' ? 'events.html' : href(a); }
+  function fhref(a) { return href(a); }
 
   var T = {
     event: function (a) {
       return '<div class="card">' + img(a, 'card-img') + '<div class="card-body">' +
         '<span class="card-tag ' + a.tagClass + '">' + a.category + '</span>' +
-        '<h3 class="card-title">' + a.title + '</h3><p class="card-excerpt">' + a.excerpt + '</p>' +
+        '<h3 class="card-title"><a href="' + href(a) + '">' + a.title + '</a></h3><p class="card-excerpt">' + a.excerpt + '</p>' +
         '<span class="card-date">' + a.date + '</span><p class="event-location">' + a.location + '</p></div></div>';
     },
     feed: function (a, i) {
@@ -101,13 +101,13 @@
   var box = document.getElementById('article-view');
   if (box) {
     var id = new URLSearchParams(location.search).get('id');
-    var a = A.filter(function (x) { return x.id === id; })[0];
+    var a = A.concat(E).filter(function (x) { return x.id === id; })[0];
     if (!a) {
       box.innerHTML = '<p class="empty-note">სტატია ვერ მოიძებნა. <a href="articles.html">← სტატიებზე დაბრუნება</a></p>';
     } else {
       document.title = a.title + ' — ჟურნალი Step';
       box.innerHTML =
-        '<a class="article-back" href="' + (a.type === 'fun' ? 'entertainment.html' : 'articles.html') + '">← უკან</a><br>' +
+        '<a class="article-back" href="' + (a.type === 'fun' ? 'entertainment.html' : a.type === 'event' ? 'events.html' : 'articles.html') + '">← უკან</a><br>' +
         '<span class="card-tag ' + a.tagClass + '">' + a.category + '</span>' +
         '<h1>' + a.title + '</h1><p class="article-lead">' + a.lead + '</p>' +
         '<div class="article-meta"><span>' + a.author + '</span><span>' + a.date + '</span></div>' +
